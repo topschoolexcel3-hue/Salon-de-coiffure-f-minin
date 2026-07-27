@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=Jost:wght@300;400;500&family=Noto+Kufi+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Jost',sans-serif;background:#FBF8F4;padding:44px 40px;color:#2E2A26}
+h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:2rem;margin-bottom:6px}
+.sub{font-size:.8rem;color:#6B625A;margin-bottom:36px}
+.row{display:grid;grid-template-columns:60px 1fr 1fr;gap:22px;align-items:center;margin-bottom:14px}
+.n{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:#C08A6E}
+.cell{padding:20px 24px;border-radius:3px;display:flex;align-items:center;justify-content:center;gap:14px}
+.dark{background:#3b332c}
+.light{background:#F3EDE5;border:1px solid rgba(46,42,38,.1)}
+.tag{font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:#6B625A;padding-left:4px}
+.hdr{display:grid;grid-template-columns:60px 1fr 1fr;gap:22px;margin-bottom:10px}
+.hdr div{font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:#C08A6E;text-align:center}
+
+/* ---- shared toggle styling (identique au site) ---- */
+.lang{display:flex;border-radius:2px;overflow:hidden}
+.dark .lang{border:1px solid rgba(255,255,255,.45)}
+.light .lang{border:1px solid rgba(46,42,38,.14)}
+.lang button{padding:.42rem .72rem;font-family:'Jost',sans-serif;font-size:.63rem;letter-spacing:.14em;font-weight:400;background:none;border:none;cursor:pointer}
+.dark .lang button{color:rgba(255,255,255,.85)}
+.light .lang button{color:#6B625A}
+.lang button.on{background:#C08A6E;color:#fff}
+.ar-face{font-family:'Noto Kufi Arabic',sans-serif;font-size:.62rem;letter-spacing:0}
+
+/* v3 globe */
+.globe{display:flex;align-items:center;gap:.5rem;padding:.44rem .9rem;border-radius:2px;cursor:pointer;background:none;font-family:'Jost',sans-serif;font-size:.63rem;letter-spacing:.18em}
+.dark .globe{border:1px solid rgba(255,255,255,.45);color:rgba(255,255,255,.9)}
+.light .globe{border:1px solid rgba(46,42,38,.14);color:#2E2A26}
+.globe svg{width:14px;height:14px}
+.sep{opacity:.4;margin:0 .1rem}
+.globe .off{opacity:.45}
+
+/* v4 single pill */
+.pill{padding:.48rem 1.1rem;border-radius:50px;cursor:pointer;background:none;font-family:'Noto Kufi Arabic',sans-serif;font-size:.66rem}
+.dark .pill{border:1px solid rgba(255,255,255,.5);color:#fff}
+.light .pill{border:1px solid rgba(46,42,38,.18);color:#2E2A26}
+</style></head><body>
+<h1>Sélecteur de langue — 4 propositions</h1>
+<p class="sub">Rendu dans le style exact du site · à gauche sur photo (haut de page) · à droite sur fond clair (après défilement)</p>
+<div class="hdr"><div></div><div>Sur la photo</div><div>Fond clair</div></div>
+
+<div class="row"><div class="n">1</div>
+  <div class="cell dark"><div class="lang"><button class="on">FR</button><button>AR</button></div><span style="color:rgba(255,255,255,.4);font-size:.58rem;letter-spacing:.2em">SYMÉTRIQUE</span></div>
+  <div class="cell light"><div class="lang"><button class="on">FR</button><button>AR</button></div></div>
+</div>
+
+<div class="row"><div class="n">2</div>
+  <div class="cell dark"><div class="lang"><button class="on">FR</button><button class="ar-face">عربي</button></div><span style="color:rgba(255,255,255,.4);font-size:.58rem;letter-spacing:.2em">LE MOT ENTIER</span></div>
+  <div class="cell light"><div class="lang"><button class="on">FR</button><button class="ar-face">عربي</button></div></div>
+</div>
+
+<div class="row"><div class="n">3</div>
+  <div class="cell dark"><button class="globe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg><span>FR</span><span class="sep">/</span><span class="off ar-face">عربي</span></button><span style="color:rgba(255,255,255,.4);font-size:.58rem;letter-spacing:.2em">ICÔNE GLOBE</span></div>
+  <div class="cell light"><button class="globe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18"/></svg><span>FR</span><span class="sep">/</span><span class="off ar-face">عربي</span></button></div>
+</div>
+
+<div class="row"><div class="n">4</div>
+  <div class="cell dark"><button class="pill">عربي</button><span style="color:rgba(255,255,255,.4);font-size:.58rem;letter-spacing:.2em">BOUTON UNIQUE</span></div>
+  <div class="cell light"><button class="pill">عربي</button></div>
+</div>
+</body></html>
